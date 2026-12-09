@@ -1,0 +1,45 @@
+body
+{
+    background-color: rgba(102, 51, 153, 0.288);
+    text-align: center;
+}
+
+.heading
+{
+    text-align: center;
+    border-bottom: 2px double rebeccapurple;
+}
+
+.recipe_list{
+    list-style: none;
+}
+
+.recipe_list li
+{
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 2px solid rebeccapurple;
+    background-color: rgba(102, 51, 153, 0.295);
+}
+
+.recipe_heading
+{
+    text-align: center;
+}
+
+h2{
+    border-bottom:2px solid black;
+}
+
+.ingredients_list{
+    list-style: none;
+}
+
+.home
+{
+    font-size: 30px;
+    background-color: rebeccapurple;
+    border: 2px solid black;
+    color: white;
+    padding: 3px;
+}
